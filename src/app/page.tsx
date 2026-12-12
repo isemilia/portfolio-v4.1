@@ -39,21 +39,21 @@ export default async function Home() {
       </Title>
       <Text component={'div'} className={'mt-[16px]'}>
         <p>
-          I'm a frontend developer with 5 years of commercial experience, mostly
-          working with <Highlight>React</Highlight>,{' '}
+          I&apos;m a frontend developer with 5 years of commercial experience,
+          mostly working with <Highlight>React</Highlight>,{' '}
           <Highlight>Next.js</Highlight>, and <Highlight>TypeScript</Highlight>.
         </p>
         <p>
-          I've worked on different kinds of applications, including real-estate
-          marketplaces, CRM and HRM systems, and internal business tools. My
-          work has involved building new features, integrating APIs, working
-          with real-time updates, and developing reusable components.
+          I&apos;ve worked on different kinds of applications, including
+          real-estate marketplaces, CRM and HRM systems, and internal business
+          tools. My work has involved building new features, integrating APIs,
+          working with real-time updates, and developing reusable components.
         </p>
         <p>
-          I've also been involved in frontend architecture decisions, code
-          reviews, and technical interviews. I'm comfortable working on both new
-          features and existing applications, from implementation to ongoing
-          maintenance.
+          I&apos;ve also been involved in frontend architecture decisions, code
+          reviews, and technical interviews. I&apos;m comfortable working on
+          both new features and existing applications, from implementation to
+          ongoing maintenance.
         </p>
       </Text>
       <AppCta className={'mt-[30px]'} />
