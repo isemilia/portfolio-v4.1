@@ -1,7 +1,7 @@
 [
   {
     "title": "Frontend developer",
-    "description": "Built and maintained the front end of a real-estate marketplace using Next.js, React, and TypeScript.\nImplemented key user flows.\nExtended and maintained the platform’s admin panel using React.\nContributed to frontend architecture decisions, structural patterns, and development standards.\nReviewed 5-8 pull requests weekly to ensure code quality and consistency across features.\nConducted technical interviews for frontend candidates.\nCollaborated with backend and product teams to define implementation details and deliver features in a fast-paced environment.",
+    "description": "Working on multiple web applications using React, Next.js, and TypeScript.\n\n Developed features for a real-estate marketplace, including listing management, verification, reviews, offers, and user profiles.\n Built a legal case management MVP from scratch in an Nx monorepo, delivering it within 3 months using Claude Code.\n Contributed to frontend architecture, reusable components, and development standards. Reviewed 5–8 pull requests weekly and conducted technical interviews.\n Maintained and extended an existing payment system, implementing new features and fixing bugs.",
     "date": "Apr 2025 - present",
     "tags": [
       {
