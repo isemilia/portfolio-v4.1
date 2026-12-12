@@ -34,10 +34,7 @@ const Profile: FC = () => {
           </div>
         </div>
         <Text component={'div'}>
-          <p>
-            Building web applications with React, Next.js, and TypeScript,
-            focusing on clean architecture and maintainable UI systems
-          </p>
+          <p>Building web applications with React, Next.js & TypeScript</p>
         </Text>
         <div className={classes.links}>
           <AppLink component={'div'} icon={<SuitcaseIcon />}>

@@ -39,21 +39,21 @@ export default async function Home() {
       </Title>
       <Text component={'div'} className={'mt-[16px]'}>
         <p>
-          I&apos;m a frontend developer with 4+ years of experience specializing
-          in <Highlight>TypeScript</Highlight>, <Highlight>React</Highlight>,
-          and <Highlight>Next.js</Highlight>. I’ve worked on CRM and HRM
-          systems, marketplaces, UI libraries, and internal business tools.
+          I'm a frontend developer with 5 years of commercial experience, mostly
+          working with <Highlight>React</Highlight>,{' '}
+          <Highlight>Next.js</Highlight>, and <Highlight>TypeScript</Highlight>.
         </p>
         <p>
-          I work with <Highlight>REST APIs</Highlight>,{' '}
-          <Highlight>GraphQL</Highlight>, <Highlight>WebSocket</Highlight>, and{' '}
-          <Highlight>SSE</Highlight> to support real-time and data-driven
-          interfaces. I&apos;ve contributed to frontend architecture decisions,
-          reusable component systems, development standards, and code reviews,
-          and participated in technical interviews for frontend candidates. I
-          regularly collaborate with backend and product teams to define
-          implementation details and deliver features in a fast-paced
-          environment.
+          I've worked on different kinds of applications, including real-estate
+          marketplaces, CRM and HRM systems, and internal business tools. My
+          work has involved building new features, integrating APIs, working
+          with real-time updates, and developing reusable components.
+        </p>
+        <p>
+          I've also been involved in frontend architecture decisions, code
+          reviews, and technical interviews. I'm comfortable working on both new
+          features and existing applications, from implementation to ongoing
+          maintenance.
         </p>
       </Text>
       <AppCta className={'mt-[30px]'} />
