@@ -15,6 +15,10 @@ const Page = async () => {
     schema: projectsListSchema,
   });
 
+  console.log(response);
+  console.log(response.status);
+  console.log(response.data);
+
   if (response.status === 'error') {
     return <p>{response.message}</p>;
   }
