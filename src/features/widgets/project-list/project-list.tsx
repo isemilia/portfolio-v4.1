@@ -8,17 +8,16 @@ import Project from '@/ui/components/project';
 import { useState } from 'react';
 
 const filters = [
-  { name: 'featured', label: 'Featured' },
-  { name: 'spa', label: 'SPA' },
-  { name: 'plain', label: 'Plain JS' },
-  { name: 'static', label: 'Static' },
+  { name: 'apps', label: 'Apps' },
+  { name: 'websites', label: 'Websites' },
+  { name: 'writing', label: 'Writing' },
 ];
 
 const ProjectList: TComponent<
   false,
   { projects: z.infer<typeof projectsListSchema> }
 > = ({ projects }) => {
-  const [filter, setFilter] = useState('featured');
+  const [filter, setFilter] = useState('apps');
 
   return (
     <div className={'space-y-[30px]'}>

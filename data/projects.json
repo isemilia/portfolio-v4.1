@@ -1,25 +1,21 @@
 [
   {
     "id": 1,
-    "img": "/img/projects/taskhub.png",
-    "title": "\"TaskHub\" - Task Management",
-    "description": "Minimalist task manager, my first full-stack project. Powered by React and MUI on the front end, and NodeJS on the back end.",
-    "href": "https://tasks-isemilia.vercel.app/",
+    "img": "/img/projects/commonly.png",
+    "title": "Commonly - One Question a Day",
+    "description": "A full-stack app where people answer a daily question and read anonymous answers from others. I planned, designed and built it, including moderation tools.",
+    "href": "https://believed-burn-945.notion.site/Presentation-43599fca68dd80888b98ec87b85f4cd6",
     "tags": [
       {
-        "label": "Desktop only",
+        "label": "Responsive",
         "type": "primary"
       },
       {
+        "label": "Next.js",
+        "type": "secondary"
+      },
+      {
         "label": "React",
-        "type": "secondary"
-      },
-      {
-        "label": "Redux",
-        "type": "secondary"
-      },
-      {
-        "label": "RTK Query",
         "type": "secondary"
       },
       {
@@ -27,47 +23,27 @@
         "type": "secondary"
       },
       {
-        "label": "MUI",
+        "label": "PostgreSQL",
         "type": "secondary"
       },
       {
-        "label": "SCSS",
-        "type": "secondary"
-      },
-      {
-        "label": "NodeJS",
-        "type": "secondary"
-      },
-      {
-        "label": "Express",
-        "type": "secondary"
-      },
-      {
-        "label": "MongoDB",
+        "label": "Tailwind",
         "type": "secondary"
       }
     ],
     "links": [
       {
+        "label": "Case study",
+        "type": "docs",
+        "href": "https://believed-burn-945.notion.site/Presentation-43599fca68dd80888b98ec87b85f4cd6"
+      },
+      {
         "label": "Source",
         "type": "source",
-        "href": "https://github.com/isemilia/task-management"
-      },
-      {
-        "label": "Docs",
-        "type": "docs",
-        "href": "https://isemilia.notion.site/Task-Management-Dev-Docs-b4e7911988a743bbb4e2bb562c97e2c3?pvs=4"
-      },
-      {
-        "label": "Back end",
-        "type": "default",
-        "href": "https://github.com/isemilia/task-management-backend"
+        "href": "https://github.com/isemilia/qotd"
       }
     ],
-    "categories": [
-      "spa",
-      "back-end"
-    ]
+    "categories": ["apps"]
   },
   {
     "id": 2,
@@ -108,9 +84,7 @@
         "href": "https://github.com/isemilia/fast-pace-app"
       }
     ],
-    "categories": [
-      "spa"
-    ]
+    "categories": ["apps"]
   },
   {
     "id": 3,
@@ -151,9 +125,7 @@
         "href": "https://github.com/isemilia/weather-react"
       }
     ],
-    "categories": [
-      "spa"
-    ]
+    "categories": ["apps"]
   },
   {
     "id": 4,
@@ -161,9 +133,7 @@
     "title": "Stopwatch & Notes",
     "description": "Stopwatch with note-taking feature and local storage for data persistence. One of my oldest projects.",
     "href": "https://isemilia.github.io/stopwatch/dist/",
-    "categories": [
-      "plain"
-    ],
+    "categories": ["apps"],
     "tags": [
       {
         "label": "Responsive",
@@ -200,9 +170,7 @@
     "title": "Date Countdown",
     "description": "Date countdown tool with persistent data on refresh. One of my earliest JS apps.",
     "href": "https://isemilia.github.io/date-calculator/app",
-    "categories": [
-      "plain"
-    ],
+    "categories": ["apps"],
     "tags": [
       {
         "label": "Responsive",
@@ -235,140 +203,11 @@
   },
   {
     "id": 6,
-    "img": "/img/projects/portfolio-v3.png",
-    "title": "Portfolio v3 (2023)",
-    "description": "Third version of my personal portfolio website.",
-    "href": "https://emilia.alwaysdata.net/",
-    "categories": [
-      "static"
-    ],
-    "tags": [
-      {
-        "label": "Responsive",
-        "type": "primary"
-      },
-      {
-        "label": "HTML",
-        "type": "secondary"
-      },
-      {
-        "label": "CSS",
-        "type": "secondary"
-      },
-      {
-        "label": "SCSS",
-        "type": "secondary"
-      },
-      {
-        "label": "JavaScript",
-        "type": "secondary"
-      },
-      {
-        "label": "PHP",
-        "type": "secondary"
-      },
-      {
-        "label": "EmailJS",
-        "type": "secondary"
-      }
-    ],
-    "links": []
-  },
-  {
-    "id": 7,
-    "img": "/img/projects/portfolio-v2.png",
-    "title": "Portfolio v2 (2022)",
-    "description": "Second iteration of my portfolio.",
-    "href": "https://isemilia.github.io/portfolio-v2/",
-    "categories": [
-      "static"
-    ],
-    "tags": [
-      {
-        "label": "Responsive",
-        "type": "primary"
-      },
-      {
-        "label": "HTML",
-        "type": "secondary"
-      },
-      {
-        "label": "CSS",
-        "type": "secondary"
-      },
-      {
-        "label": "SCSS",
-        "type": "secondary"
-      },
-      {
-        "label": "JavaScript",
-        "type": "secondary"
-      }
-    ],
-    "links": [
-      {
-        "label": "Source",
-        "type": "source",
-        "href": "https://github.com/isemilia/portfolio-v2"
-      }
-    ]
-  },
-  {
-    "id": 8,
-    "img": "/img/projects/openbiz.png",
-    "title": "Openbiz",
-    "description": "Landing page for a service for non-residents of Kazakhstan.",
-    "href": "https://isemilia.github.io/openbiz/dist",
-    "categories": [
-      "static"
-    ],
-    "tags": [
-      {
-        "label": "Responsive",
-        "type": "primary"
-      },
-      {
-        "label": "HTML",
-        "type": "secondary"
-      },
-      {
-        "label": "CSS",
-        "type": "secondary"
-      },
-      {
-        "label": "SCSS",
-        "type": "secondary"
-      },
-      {
-        "label": "JavaScript",
-        "type": "secondary"
-      },
-      {
-        "label": "PHP",
-        "type": "secondary"
-      },
-      {
-        "label": "WordPress",
-        "type": "secondary"
-      }
-    ],
-    "links": [
-      {
-        "label": "Source",
-        "type": "source",
-        "href": "https://github.com/isemilia/openbiz"
-      }
-    ]
-  },
-  {
-    "id": 9,
     "img": "/img/projects/portfolio-v4.1.png",
     "title": "This website :)",
     "description": "The latest version of my personal portfolio website.",
     "href": "https://isemilia.vercel.app",
-    "categories": [
-      "spa"
-    ],
+    "categories": ["websites"],
     "tags": [
       {
         "label": "Responsive",
@@ -409,43 +248,133 @@
     ]
   },
   {
-    "id": 10,
-    "img": "/img/projects/cfa-github.png",
-    "title": "Component-Focused Architecture (CFA)",
-    "description": "A GitHub organization where I break down how to structure front-end projects to improve developer experience",
-    "href": "https://github.com/Component-Focused-Architecture-CFA",
-    "categories": [
-      "featured"
-    ],
+    "id": 7,
+    "img": "/img/projects/openbiz.png",
+    "title": "Openbiz",
+    "description": "Landing page for a service for non-residents of Kazakhstan.",
+    "href": "https://isemilia.github.io/openbiz/dist",
+    "categories": ["websites"],
     "tags": [
       {
-        "label": "Documentation",
+        "label": "Responsive",
         "type": "primary"
       },
       {
-        "label": "React",
+        "label": "HTML",
         "type": "secondary"
       },
       {
-        "label": "Next",
+        "label": "CSS",
         "type": "secondary"
       },
       {
-        "label": "Architecture",
+        "label": "SCSS",
+        "type": "secondary"
+      },
+      {
+        "label": "JavaScript",
+        "type": "secondary"
+      },
+      {
+        "label": "PHP",
+        "type": "secondary"
+      },
+      {
+        "label": "WordPress",
+        "type": "secondary"
+      }
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "href": "https://github.com/isemilia/openbiz"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "img": "/img/projects/portfolio-v3.png",
+    "title": "Portfolio v3 (2023)",
+    "description": "Third version of my personal portfolio website.",
+    "href": "https://emilia.alwaysdata.net/",
+    "categories": ["websites"],
+    "tags": [
+      {
+        "label": "Responsive",
+        "type": "primary"
+      },
+      {
+        "label": "HTML",
+        "type": "secondary"
+      },
+      {
+        "label": "CSS",
+        "type": "secondary"
+      },
+      {
+        "label": "SCSS",
+        "type": "secondary"
+      },
+      {
+        "label": "JavaScript",
+        "type": "secondary"
+      },
+      {
+        "label": "PHP",
+        "type": "secondary"
+      },
+      {
+        "label": "EmailJS",
         "type": "secondary"
       }
     ],
     "links": []
   },
   {
-    "id": 11,
+    "id": 9,
+    "img": "/img/projects/portfolio-v2.png",
+    "title": "Portfolio v2 (2022)",
+    "description": "Second iteration of my portfolio.",
+    "href": "https://isemilia.github.io/portfolio-v2/",
+    "categories": ["websites"],
+    "tags": [
+      {
+        "label": "Responsive",
+        "type": "primary"
+      },
+      {
+        "label": "HTML",
+        "type": "secondary"
+      },
+      {
+        "label": "CSS",
+        "type": "secondary"
+      },
+      {
+        "label": "SCSS",
+        "type": "secondary"
+      },
+      {
+        "label": "JavaScript",
+        "type": "secondary"
+      }
+    ],
+    "links": [
+      {
+        "label": "Source",
+        "type": "source",
+        "href": "https://github.com/isemilia/portfolio-v2"
+      }
+    ]
+  },
+  {
+    "id": 10,
     "img": "/img/projects/cfa-article.png",
     "title": "Component-Focused Architecture: A Better Way to Organize Your Front-End Projects",
     "description": "An article about my approach to front-end architecture",
     "href": "https://dev.to/isemilia/a-better-way-to-organize-your-front-end-projects-component-focused-architecture-cfa-42hb",
-    "categories": [
-      "featured"
-    ],
+    "categories": ["writing"],
     "tags": [
       {
         "label": "Article",
