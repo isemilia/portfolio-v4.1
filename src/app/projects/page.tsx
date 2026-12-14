@@ -1,7 +1,7 @@
 import { projectsListSchema } from '@/shared/api/types/projects';
 import ProjectList from '@/features/widgets/project-list';
 import { Metadata } from 'next';
-import safeFetch from '@/shared/utils/functions/safe-fetch/safe-fetch';
+import readJsonFile from '@/shared/utils/functions/read-json-file';
 
 export const metadata: Metadata = {
   title: 'Projects',
@@ -10,20 +10,15 @@ export const metadata: Metadata = {
 };
 
 const Page = async () => {
-  const response = await safeFetch({
-    url: `${process.env.API_URL}/api/projects`,
-    schema: projectsListSchema,
-  });
+  const projects = projectsListSchema.parse(
+    await readJsonFile('data/projects.json'),
+  );
 
-  if (response.status === 'error') {
-    return <p>{response.message}</p>;
-  }
-
-  if (!response.data?.length) {
+  if (!projects.length) {
     return <p>Could not find projects</p>;
   }
 
-  return <ProjectList projects={response.data} />;
+  return <ProjectList projects={projects} />;
 };
 
 export default Page;
